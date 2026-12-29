@@ -1,0 +1,32 @@
+# Información General
+
+## ¿Qué es Bandit?
+
+Es un *wargame* (juego de retos) de la comunidad OverTheWire, pensado para quienes empiezan desde cero. Te conectas por SSH a un servidor Linux y, a lo largo de más de 30 niveles, usas la terminal para encontrar la clave que abre el siguiente.
+
+## Sobre este proyecto
+
+Voy a resolver un nivel por día y a documentar los comandos que vaya aprendiendo, junto con mi proceso para superar cada reto. Así practico la terminal y voy armando mi portafolio.
+
+> **Aviso:** aquí no encontrarás contraseñas. Intenta cada nivel antes de leer cómo lo resolví.
+
+## Recomendaciones personales
+
+- Tener una terminal con la que se pueda usar SSH, por ejemplo:
+    * Windows / [Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701?ocid=webpdpshare)
+    * macOS / [iTerm2](https://iterm2.com/)
+    * Linux / [Kitty](https://sw.kovidgoyal.net/kitty/)
+- Usar [explainshell](https://explainshell.com/) para poder saber más información sobre una línea de comando y saber cómo funciona.
+- Usar [obsidian](https://obsidian.md/) para tomar notas y tener organizadas notas, archivos, carpetas, etc.
+
+## Comandos que se usarán
+
+- [SSH](Comandos/SSH.md)
+
+## Niveles
+
+- [Nivel 0](Niveles/Nivel_0.md)
+
+## Créditos
+
+Los retos documentados aquí son de: [OverTheWire: Bandit](https://overthewire.org/wargames/bandit/).
