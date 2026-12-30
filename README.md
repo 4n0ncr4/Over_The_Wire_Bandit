@@ -18,14 +18,21 @@ Voy a resolver un nivel por día y a documentar los comandos que vaya aprendiend
     * Linux / [Kitty](https://sw.kovidgoyal.net/kitty/)
 - Usar [explainshell](https://explainshell.com/) para poder saber más información sobre una línea de comando y saber cómo funciona.
 - Usar [obsidian](https://obsidian.md/) para tomar notas y tener organizadas notas, archivos, carpetas, etc.
+- Para investigar/preguntar acerca de soluciones a algún problema [stackoverflow](https://stackoverflow.com/)
+- Y dentro de la terminal usar los comandos: [help](Comandos/help.md), [man](Comandos/man.md) para darse una idea más detallada acerca de los comandos, su síntaxis, descripción, etc.
 
 ## Comandos que se usarán
 
-- [SSH](Comandos/SSH.md)
+- [ssh](Comandos/ssh.md)
+- [ls](Comandos/ls.md)
+- [cat](Comandos/cat.md)
+- [man](Comandos/man.md)
+- [help](Comandos/help.md)
 
 ## Niveles
 
 - [Nivel 0](Niveles/Nivel_0.md)
+- [Nivel 0 => 1](Niveles/Nivel_0-1.md)
 
 ## Créditos
 

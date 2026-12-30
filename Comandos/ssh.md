@@ -1,4 +1,4 @@
-# SSH
+# ssh
 
 SSH (Secure Shell) es un protocolo de red criptográfico que permite conectarse y administrar servidores o equipos remotos de forma cifrada.
 
