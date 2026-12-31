@@ -20,6 +20,7 @@ Voy a resolver un nivel por día y a documentar los comandos que vaya aprendiend
 - Usar [obsidian](https://obsidian.md/) para tomar notas y tener organizadas notas, archivos, carpetas, etc.
 - Para investigar/preguntar acerca de soluciones a algún problema [stackoverflow](https://stackoverflow.com/)
 - Y dentro de la terminal usar los comandos: [help](Comandos/help.md), [man](Comandos/man.md) para darse una idea más detallada acerca de los comandos, su síntaxis, descripción, etc.
+- Para navegar e investigar información por tu cuenta y no depender mucho de los resultados de la IA, recomiendo usar el navegador [LibreWolf](https://librewolf.net/) usando como motor de búsqueda DuckDuckGo.
 
 ## Comandos que se usarán
 
@@ -33,6 +34,7 @@ Voy a resolver un nivel por día y a documentar los comandos que vaya aprendiend
 
 - [Nivel 0](Niveles/Nivel_0.md)
 - [Nivel 0 => 1](Niveles/Nivel_0-1.md)
+- [Nivel 1 => 2](Niveles/Nivel_1-2.md)
 
 ## Créditos
 
