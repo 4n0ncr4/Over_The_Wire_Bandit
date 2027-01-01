@@ -25,10 +25,11 @@ Voy a resolver un nivel por día y a documentar los comandos que vaya aprendiend
 ## Comandos que se usarán
 
 - [ssh](Comandos/ssh.md)
-- [ls](Comandos/ls.md)
-- [cat](Comandos/cat.md)
 - [man](Comandos/man.md)
 - [help](Comandos/help.md)
+- [ls](Comandos/ls.md)
+- [cat](Comandos/cat.md)
+- [cd](Comandos/cd.md)
 
 ## Niveles
 
@@ -36,6 +37,7 @@ Voy a resolver un nivel por día y a documentar los comandos que vaya aprendiend
 - [Nivel 0 => 1](Niveles/Nivel_0-1.md)
 - [Nivel 1 => 2](Niveles/Nivel_1-2.md)
 - [Nivel 2 => 3](Niveles/Nivel_2-3.md)
+- [Nivel 3 => 4](Niveles/Nivel_3-4.md)
 
 ## Créditos
 
